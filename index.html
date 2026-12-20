@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tecella AI · Automação Inteligente</title>
+<meta name="description" content="Tecella AI: automação inteligente para empresas. Atendimento automático no WhatsApp, pedidos direto na planilha e lembretes para clientes. Praia Grande e região. Diagnóstico gratuito.">
+<meta property="og:title" content="Tecella AI · Automação Inteligente">
+<meta property="og:description" content="Seu comércio responde no WhatsApp na hora, até depois de fechar. Diagnóstico gratuito em Praia Grande e região.">
+<meta property="og:image" content="https://yuribaez.github.io/tecella-site/og.png">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0A0811">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2228%22%20fill%3D%22%230A0811%22%2F%3E%3Cg%20transform%3D%22rotate(45%2060%2060)%22%3E%3Cg%20stroke%3D%22%23C9A6FF%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%3E%3Cline%20x1%3D%2247%22%20y1%3D%2219%22%20x2%3D%2247%22%20y2%3D%2264.5%22%2F%3E%3Cline%20x1%3D%2247%22%20y1%3D%2281.5%22%20x2%3D%2247%22%20y2%3D%22101%22%2F%3E%3Cline%20x1%3D%2273%22%20y1%3D%2219%22%20x2%3D%2273%22%20y2%3D%2238.5%22%2F%3E%3Cline%20x1%3D%2273%22%20y1%3D%2255.5%22%20x2%3D%2273%22%20y2%3D%22101%22%2F%3E%3C%2Fg%3E%3Cg%20stroke%3D%22%238A2BE2%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%3E%3Cline%20x1%3D%2219%22%20y1%3D%2247%22%20x2%3D%2238.5%22%20y2%3D%2247%22%2F%3E%3Cline%20x1%3D%2255.5%22%20y1%3D%2247%22%20x2%3D%22101%22%20y2%3D%2247%22%2F%3E%3Cline%20x1%3D%2219%22%20y1%3D%2273%22%20x2%3D%2264.5%22%20y2%3D%2273%22%2F%3E%3Cline%20x1%3D%2281.5%22%20y1%3D%2273%22%20x2%3D%22101%22%20y2%3D%2273%22%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%2247%22%20cy%3D%2219%22%20r%3D%226.5%22%20fill%3D%22%23C9A6FF%22%2F%3E%3Ccircle%20cx%3D%2247%22%20cy%3D%2219%22%20r%3D%222.73%22%20fill%3D%22%23F5F5FF%22%2F%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2247%22%20r%3D%226.5%22%20fill%3D%22%238A2BE2%22%2F%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2247%22%20r%3D%222.73%22%20fill%3D%22%23F5F5FF%22%2F%3E%3Ccircle%20cx%3D%2247%22%20cy%3D%22101%22%20r%3D%226.5%22%20fill%3D%22%23C9A6FF%22%2F%3E%3Ccircle%20cx%3D%2247%22%20cy%3D%22101%22%20r%3D%222.73%22%20fill%3D%22%23F5F5FF%22%2F%3E%3Ccircle%20cx%3D%22101%22%20cy%3D%2247%22%20r%3D%226.5%22%20fill%3D%22%238A2BE2%22%2F%3E%3Ccircle%20cx%3D%22101%22%20cy%3D%2247%22%20r%3D%222.73%22%20fill%3D%22%23F5F5FF%22%2F%3E%3Ccircle%20cx%3D%2273%22%20cy%3D%2219%22%20r%3D%226.5%22%20fill%3D%22%23C9A6FF%22%2F%3E%3Ccircle%20cx%3D%2273%22%20cy%3D%2219%22%20r%3D%222.73%22%20fill%3D%22%23F5F5FF%22%2F%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2273%22%20r%3D%226.5%22%20fill%3D%22%238A2BE2%22%2F%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2273%22%20r%3D%222.73%22%20fill%3D%22%23F5F5FF%22%2F%3E%3Ccircle%20cx%3D%2273%22%20cy%3D%22101%22%20r%3D%226.5%22%20fill%3D%22%23C9A6FF%22%2F%3E%3Ccircle%20cx%3D%2273%22%20cy%3D%22101%22%20r%3D%222.73%22%20fill%3D%22%23F5F5FF%22%2F%3E%3Ccircle%20cx%3D%22101%22%20cy%3D%2273%22%20r%3D%226.5%22%20fill%3D%22%238A2BE2%22%2F%3E%3Ccircle%20cx%3D%22101%22%20cy%3D%2273%22%20r%3D%222.73%22%20fill%3D%22%23F5F5FF%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* paleta Tecella AI (documento mestre): --rose = roxo neon, --lil = lilás para texto de destaque; --on = texto sobre o destaque, --on = texto sobre o destaque, --on2 = texto secundário sobre o destaque */
+:root{color-scheme:dark;--bg:#0A0811;--bg2:#140f22;--ink:#F5F5FF;--soft:#c4bdd8;--rose:#8A2BE2;--lil:#C9A6FF;--on:#fff;--on2:#efe4ff;--dusk:#8f84ad;--line:#241a3d}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;margin:0;line-height:1.05}
+h1{font-weight:300;font-size:clamp(36px,5.4vw,58px);letter-spacing:-.02em}
+h2{font-weight:300;font-size:clamp(30px,4vw,44px);letter-spacing:-.01em;margin-bottom:28px}
+h3{font-weight:600;font-size:20px;margin-bottom:8px}
+p{margin:0 0 12px;max-width:62ch;color:var(--soft)}
+.band{padding-block:clamp(36px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--rose);color:var(--on);font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:16px}
+.btn.alt{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--dusk)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+
+/* topo */
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;padding-inline:max(5vw,16px);max-width:none}
+.logo{font:600 19px Sora,sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo .marca{width:34px;height:34px;flex:none}
+.logo em{font-style:normal;font-weight:300;color:var(--lil)}
+nav .links{display:flex;gap:22px;margin-left:auto;font-size:15px}
+nav .links a{text-decoration:none;color:var(--soft)}
+nav .links a:hover{color:var(--ink)}
+nav .btn{min-height:40px;padding:0 16px;font-size:15px}
+@media(max-width:760px){nav .links{display:none}nav .btn{margin-left:auto}}
+
+/* hero */
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero{background:radial-gradient(60% 70% at 85% 30%,rgba(138,43,226,.22),transparent 70%),radial-gradient(40% 50% at 0% 100%,rgba(42,15,79,.6),transparent 70%)}
+.eyebrow{display:inline-block;font-size:14px;font-weight:600;letter-spacing:.04em;color:var(--lil);margin-bottom:18px}
+.hero p{font-size:18px;margin-top:20px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.ticks{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:10px;color:var(--soft)}
+.ticks li{display:flex;gap:10px;align-items:flex-start}
+.ticks li::before{content:"✓";flex:none;display:grid;place-items:center;width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--rose);color:var(--on);font-size:12px;font-weight:700;line-height:1}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* celular */
+.stage{position:relative;display:flex;justify-content:center;padding:20px 0}
+.stage::before{content:"";position:absolute;inset:6% 4% 0;border-radius:44% 56% 50% 50%;background:radial-gradient(circle at 40% 35%,color-mix(in srgb,var(--rose) 28%,var(--bg)),var(--bg) 70%)}
+.phone{position:relative;width:min(330px,100%);border-radius:40px;padding:12px;background:linear-gradient(160deg,#3a3d44,#121417);box-shadow:0 30px 60px -20px #000,inset 0 1px 0 #6a6e78}
+.screen{border-radius:30px;overflow:hidden;background:#0e1013;color:#fff}
+.chathead{display:flex;align-items:center;gap:10px;padding:14px 16px;background:#1f2329}
+.chathead b{display:block;font-size:15px}
+.chathead small{color:color-mix(in srgb,var(--rose) 45%,#fff);font-size:13px}
+.av{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#ffb86b,#e8453c);flex:none}
+.msgs{display:flex;flex-direction:column;gap:8px;padding:16px 12px 20px;min-height:430px}
+.m{max-width:84%;padding:8px 11px;border-radius:14px;font-size:14px;line-height:1.4;white-space:pre-line}
+.m.in{align-self:flex-end;background:var(--rose);color:var(--on);border-bottom-right-radius:4px}
+.m.out{align-self:flex-start;background:#1f2329;color:#eef0f3;border-bottom-left-radius:4px}
+.m time{display:block;text-align:right;font-size:11px;opacity:.65;margin-top:2px}
+.sheet{position:absolute;right:-6px;bottom:28px;width:min(220px,62%);background:#fff;color:#1b1d22;border-radius:12px;padding:10px 12px;box-shadow:0 18px 40px -12px #000;font-size:13px}
+.sheet b{display:block;font-size:12px;color:#5f6470;font-weight:600;margin-bottom:6px}
+.sheet .row{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-top:1px solid #eee}
+.sheet .row.new{background:color-mix(in srgb,var(--rose) 22%,#fff);margin-inline:-12px;padding-inline:12px}
+.note{font-size:13px;color:var(--dusk);text-align:center;margin-top:10px}
+@media(max-width:480px){.sheet{position:static;width:100%;margin-top:12px}.stage{flex-direction:column;align-items:center}}
+
+/* dor */
+.pain{background:var(--bg2)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px)}
+@media(max-width:860px){.grid3{grid-template-columns:minmax(0,1fr)}}
+.pain h3{color:var(--lil)}
+
+/* serviços */
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:960px){.svc{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--bg2);border-radius:20px;padding:26px;display:flex;flex-direction:column}
+.card.main{background:var(--rose);color:var(--on)}
+.card.main p,.card.main li{color:var(--on2)}
+.card ul{margin:8px 0 0;padding-left:18px;color:var(--soft);display:grid;gap:6px}
+.tag{align-self:flex-start;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--bg);color:var(--lil);margin-bottom:14px}
+
+/* passos */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
+@media(max-width:960px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+.steps li{counter-increment:s;border-top:2px solid var(--dusk);padding-top:16px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--rose);color:var(--on);font:600 18px Sora,sans-serif;margin-bottom:14px}
+.steps li:first-child{border-color:var(--rose)}
+
+/* segmentos */
+.segs{display:flex;flex-wrap:wrap;gap:10px}
+.more{margin-top:28px;padding:24px 26px;border-radius:20px;background:linear-gradient(120deg,#2A0F4F,var(--bg2));display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px 32px;align-items:center}
+.more h3{color:var(--lil)}
+.more p{margin:0}
+.more ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.more li{padding:8px 14px;border-radius:999px;background:rgba(201,166,255,.12);color:var(--ink);font-size:15px}
+@media(max-width:860px){.more{grid-template-columns:minmax(0,1fr)}}
+.segs span{padding:10px 16px;border-radius:999px;background:var(--bg2);color:var(--soft);font-size:15px}
+
+/* faq */
+.faq{display:grid;gap:10px;max-width:860px}
+details{background:var(--bg2);border-radius:16px;padding:0 20px}
+summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:600;display:flex;justify-content:space-between;gap:16px;min-height:44px}
+summary::after{content:"+";color:var(--lil);font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{padding-bottom:18px}
+
+/* contato */
+.cta{background:var(--rose);color:var(--on)}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:32px;align-items:center}
+.cta h2{margin-bottom:12px}
+.cta p{color:var(--on2);font-size:18px}
+.cta .btn{background:var(--on);color:var(--rose)}
+.cta .box{background:var(--bg);color:var(--ink);border-radius:20px;padding:24px}
+.cta .box p{color:var(--soft);font-size:15px}
+@media(max-width:860px){.cta .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{padding:28px max(5vw,16px);color:var(--dusk);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#inicio"><svg class="marca" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><g transform="rotate(45 60 60)"><g stroke="#C9A6FF" stroke-width="10" stroke-linecap="round"><line x1="47" y1="19" x2="47" y2="64.5"/><line x1="47" y1="81.5" x2="47" y2="101"/><line x1="73" y1="19" x2="73" y2="38.5"/><line x1="73" y1="55.5" x2="73" y2="101"/></g><g stroke="#8A2BE2" stroke-width="10" stroke-linecap="round"><line x1="19" y1="47" x2="38.5" y2="47"/><line x1="55.5" y1="47" x2="101" y2="47"/><line x1="19" y1="73" x2="64.5" y2="73"/><line x1="81.5" y1="73" x2="101" y2="73"/></g><circle cx="47" cy="19" r="6.5" fill="#C9A6FF"/><circle cx="47" cy="19" r="2.73" fill="#F5F5FF"/><circle cx="19" cy="47" r="6.5" fill="#8A2BE2"/><circle cx="19" cy="47" r="2.73" fill="#F5F5FF"/><circle cx="47" cy="101" r="6.5" fill="#C9A6FF"/><circle cx="47" cy="101" r="2.73" fill="#F5F5FF"/><circle cx="101" cy="47" r="6.5" fill="#8A2BE2"/><circle cx="101" cy="47" r="2.73" fill="#F5F5FF"/><circle cx="73" cy="19" r="6.5" fill="#C9A6FF"/><circle cx="73" cy="19" r="2.73" fill="#F5F5FF"/><circle cx="19" cy="73" r="6.5" fill="#8A2BE2"/><circle cx="19" cy="73" r="2.73" fill="#F5F5FF"/><circle cx="73" cy="101" r="6.5" fill="#C9A6FF"/><circle cx="73" cy="101" r="2.73" fill="#F5F5FF"/><circle cx="101" cy="73" r="6.5" fill="#8A2BE2"/><circle cx="101" cy="73" r="2.73" fill="#F5F5FF"/></g></svg><span>Tecella <em>AI</em></span></a>
+    <div class="links">
+      <a href="#servicos">Serviços</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#perguntas">Perguntas</a>
+    </div>
+    <a class="btn wa" href="#contato">Diagnóstico grátis</a>
+  </div>
+</nav>
+
+<header class="band hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Tecella AI · Automação Inteligente para empresas</span>
+      <h1>Seu comércio responde no WhatsApp na hora, até depois de fechar.</h1>
+      <p>Montamos o atendimento automático do seu negócio: o cliente vê o cardápio, faz o pedido ou marca horário sozinho, e tudo chega organizado numa planilha para você.</p>
+      <div class="ctas">
+        <a class="btn wa" href="#contato">Quero um diagnóstico gratuito</a>
+        <a class="btn alt" href="#servicos">Ver o que fazemos</a>
+      </div>
+      <ul class="ticks">
+        <li>Funciona no WhatsApp oficial, sem risco de bloqueio do número</li>
+        <li>Passa para uma pessoa quando o cliente pede</li>
+        <li>Atendimento local em Praia Grande e região</li>
+      </ul>
+    </div>
+    <div>
+      <div class="stage" aria-label="Exemplo de conversa automática de uma pizzaria">
+        <div class="phone">
+          <div class="screen">
+            <div class="chathead"><span class="av"></span><div><b>Pizzaria Bella Massa</b><small>responde na hora</small></div></div>
+            <div class="msgs" id="msgs"></div>
+          </div>
+        </div>
+        <div class="sheet" aria-label="Planilha de pedidos">
+          <b>Planilha de pedidos</b>
+          <div class="row"><span>Nº 1002 · Mussarela M</span><span>R$ 45</span></div>
+          <div class="row new"><span>Nº 1003 · Calabresa G</span><span>R$ 78</span></div>
+        </div>
+      </div>
+      <div class="note">Exemplo de conversa com um comércio fictício</div>
+    </div>
+  </div>
+</header>
+
+<section class="band pain">
+  <div class="wrap">
+    <h2>O WhatsApp virou o balcão da sua loja. E ele não para.</h2>
+    <div class="grid3">
+      <div><h3>As mesmas perguntas o dia todo</h3><p>Horário, endereço, preço, se entrega no bairro. Cada resposta tira você do atendimento de quem está na sua frente.</p></div>
+      <div><h3>Cliente que espera, desiste</h3><p>Quem manda mensagem e não recebe resposta logo costuma pedir no concorrente. À noite e no domingo, isso acontece ainda mais.</p></div>
+      <div><h3>Pedido anotado no caderno</h3><p>Pedido perdido, endereço errado, troco esquecido. Sem tudo num lugar só, fica difícil saber quanto vendeu.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="servicos">
+  <div class="wrap">
+    <h2>O que fazemos pelo seu negócio</h2>
+    <div class="svc">
+      <div class="card main">
+        <span class="tag">Mais pedido</span>
+        <h3>Atendimento no WhatsApp</h3>
+        <p>Um assistente que responde seus clientes na hora, 24 horas por dia.</p>
+        <ul>
+          <li>Menu com cardápio, serviços, preços e horários</li>
+          <li>Pedidos e agendamentos feitos pelo próprio cliente</li>
+          <li>Aviso automático fora do horário</li>
+          <li>Passa para você quando o cliente quiser falar com alguém</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Organização e planilhas</h3>
+        <p>Seus pedidos, agenda, estoque ou caixa organizados sem esforço.</p>
+        <ul>
+          <li>Planilha no Google preenchida automaticamente</li>
+          <li>Resumo diário de vendas no seu WhatsApp</li>
+          <li>Integração com o que você já usa</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Lembretes e pós-venda</h3>
+        <p>Menos faltas, mais avaliações e clientes que voltam.</p>
+        <ul>
+          <li>Confirmação e lembrete de horário marcado</li>
+          <li>Pedido de avaliação no Google depois do atendimento</li>
+          <li>Mensagem para clientes que sumiram</li>
+        </ul>
+      </div>
+    </div>
+    <div class="more">
+      <div><h3>E vai além do atendimento</h3><p>Cada empresa tem processos diferentes. Depois do diagnóstico, também desenvolvemos projetos sob medida:</p></div>
+      <ul><li>Marketing automatizado</li><li>Relatórios e painéis de gestão</li><li>Integração entre sistemas</li><li>Assistentes com inteligência artificial</li><li>Documentos e tarefas administrativas</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="band pain" id="como-funciona">
+  <div class="wrap">
+    <h2>Como funciona</h2>
+    <ol class="steps">
+      <li><h3>Diagnóstico gratuito</h3><p>Uma conversa de 20 minutos para entender como seus clientes chegam hoje e o que mais toma seu tempo.</p></li>
+      <li><h3>Proposta sob medida</h3><p>Você recebe uma proposta simples, com o que vamos montar, prazo e valor fechado.</p></li>
+      <li><h3>Montagem e testes</h3><p>Configuramos tudo com as informações do seu negócio e testamos com você antes de ligar.</p></li>
+      <li><h3>Acompanhamento</h3><p>Ajustes, novidades no cardápio e suporte pelo WhatsApp, incluídos na mensalidade.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Para quem é</h2>
+    <div class="segs">
+      <span>Pizzarias e lanchonetes</span><span>Restaurantes com delivery</span><span>Salões e barbearias</span><span>Clínicas e consultórios</span><span>Estética</span><span>Lojas</span><span>Oficinas</span><span>Pet shops</span><span>Escritórios</span><span>Prestadores de serviço</span><span>Empresas de logística</span>
+    </div>
+  </div>
+</section>
+
+<section class="band pain" id="perguntas">
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <div class="faq">
+      <details><summary>Meus clientes não vão achar estranho falar com um robô?</summary><p>O atendimento é rápido e direto, e a qualquer momento o cliente pode pedir para falar com uma pessoa. Para quem só quer saber o horário ou fazer um pedido, receber a resposta na hora costuma ser melhor do que esperar.</p></details>
+      <details><summary>Preciso trocar o número do meu WhatsApp?</summary><p>Não necessariamente. Conversamos no diagnóstico sobre usar o número atual ou um número novo só para o atendimento automático, e explicamos as vantagens de cada um.</p></details>
+      <details><summary>Usa o WhatsApp oficial?</summary><p>Sim. Usamos a plataforma oficial do WhatsApp para empresas, da Meta, e não aplicativos piratas que podem bloquear o seu número.</p></details>
+      <details><summary>Quanto custa?</summary><p>Depende do que o seu negócio precisa. Trabalhamos com um valor de implantação e uma mensalidade de manutenção, e você recebe o valor fechado na proposta, depois do diagnóstico gratuito.</p></details>
+      <details><summary>E se der algum problema ou eu quiser mudar algo?</summary><p>A mensalidade inclui suporte e ajustes, como mudança de preço, item novo no cardápio ou novo horário. É só chamar no WhatsApp.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band cta" id="contato">
+  <div class="wrap">
+    <div>
+      <h2>Vamos ver o que dá para automatizar no seu negócio?</h2>
+      <p>O diagnóstico é gratuito, leva 20 minutos e pode ser no seu comércio ou por chamada.</p>
+    </div>
+    <div class="box">
+      <h3>Fale com a gente</h3>
+      <p id="wa-text">Mande uma mensagem no direct do Instagram <a href="https://www.instagram.com/tecella.ai/" target="_blank" rel="noopener">@tecella.ai</a>.</p>
+      <a class="btn wa" id="wa-btn" href="https://ig.me/m/tecella.ai" target="_blank" rel="noopener" style="background:var(--rose);color:var(--on)">Chamar no direct</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>Tecella AI · Inteligência que conecta. Automação que transforma.</span>
+  <span><a href="https://www.instagram.com/tecella.ai/" target="_blank" rel="noopener">Instagram @tecella.ai</a> · Praia Grande · SP</span>
+</footer>
+
+<script>
+{
+  // Número da agência com DDI e DDD, só dígitos. Ex.: 5513999999999. Vazio = botões levam para #contato.
+  const WHATSAPP = '';
+  const MSG = 'Olá! Vi o site e quero um diagnóstico gratuito para o meu negócio.';
+
+  const conversa = [
+    ['in', 'Oi, vocês entregam no Boqueirão?', '19:42'],
+    ['out', 'Olá! Bem-vindo à Pizzaria Bella Massa 🍕\nEntregamos sim, em 40 a 60 min.\n\n1 Ver cardápio\n2 Fazer pedido\n3 Falar com atendente', '19:42'],
+    ['in', '2', '19:43'],
+    ['out', 'Ótimo! Qual sabor e tamanho?\n1 Mussarela  2 Calabresa  3 Portuguesa', '19:43'],
+    ['in', 'Calabresa grande', '19:43'],
+    ['out', 'Pedido nº 1003 confirmado! ✅\nTotal R$ 78,00 com entrega.\nPrevisão: 19h45 às 20h45.', '19:44'],
+  ];
+  const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  document.getElementById('msgs').innerHTML = conversa
+    .map(([lado, texto, hora]) => `<div class="m ${lado}">${esc(texto)}<time>${hora}</time></div>`).join('');
+
+  // Sem WhatsApp ainda: os botões levam para o direct do Instagram.
+  if (!WHATSAPP) {
+    document.querySelectorAll('a.wa').forEach(a => { if (a.id !== 'wa-btn') { a.href = 'https://ig.me/m/tecella.ai'; a.target = '_blank'; a.rel = 'noopener'; } });
+  }
+  if (WHATSAPP) {
+    const link = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(MSG)}`;
+    document.querySelectorAll('a.wa').forEach(a => { a.href = link; a.target = '_blank'; a.rel = 'noopener'; });
+    const n = WHATSAPP.replace(/^55(\d{2})(\d{4,5})(\d{4})$/, '($1) $2-$3');
+    document.getElementById('wa-text').textContent = `WhatsApp: ${n}`;
+    document.getElementById('wa-btn').textContent = 'Chamar no WhatsApp';
+  }
+}
+</script>
+
+</body>
+</html>
